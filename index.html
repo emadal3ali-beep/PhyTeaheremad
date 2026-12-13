@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منصة معلم الفيزياء – احجز حصتك</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f3f6fa;--card:#fff;--tx:#10243e;--mu:#5a6a82;--ink:#10243e;--ac:#d98a00;--acb:#fff3d6;--bd:#d5dde8;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1424;--card:#142138;--tx:#e9eef8;--mu:#9bacc6;--ink:#0a1322;--ac:#f2b233;--acb:#2b2410;--bd:#2a3a58;--on:#e9eef8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1424;--card:#142138;--tx:#e9eef8;--mu:#9bacc6;--ink:#0a1322;--ac:#f2b233;--acb:#2b2410;--bd:#2a3a58;--on:#e9eef8;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.85 "IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#10243e;z-index:10}
+.w{max-width:900px;margin:auto;padding:0 18px}
+.hero{background:#10243e;color:#fff;padding:34px 0 40px;position:relative;overflow:hidden}
+.hero .w{display:grid;gap:20px}
+.brand{font-weight:700;font-size:18px;color:#f2b233}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.35;margin:0}
+.hero p{margin:0;max-width:520px;color:#c9d6ea}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.b{font:inherit;font-weight:700;text-decoration:none;display:inline-block;padding:10px 22px;border-radius:8px;border:2px solid #f2b233;min-height:44px;cursor:pointer}
+.b.p{background:#f2b233;color:#10243e}.b.s{background:transparent;color:#f2b233}
+.b:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f2b233;outline-offset:2px}
+.arc{width:100%;max-width:520px;height:auto}
+section{padding:34px 0 6px}
+h2{font-size:25px;margin:0 0 6px}
+.lead{color:var(--mu);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px 18px}
+.c h3{margin:0 0 4px;font-size:19px}
+.c p{margin:0 0 8px;color:var(--mu);font-size:16px}
+.pr{font-weight:700;color:var(--ac)}
+.steps{counter-reset:s;display:grid;gap:10px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px 12px 16px;display:flex;gap:14px;align-items:center}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--ac);color:#10243e;font-weight:700;display:grid;place-items:center}
+.free{background:var(--acb);border:1px solid var(--ac);border-radius:10px;padding:18px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.free b{font-size:19px}
+.free .b{background:var(--ac);color:#10243e}
+form{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:18px;display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:600;font-size:16px}
+input,select{font:inherit;color:var(--tx);background:var(--bg);border:1.5px solid var(--bd);border-radius:8px;padding:9px 12px;min-height:44px;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+#send{background:var(--ink);color:#fff;border-color:var(--ink);text-align:center}
+#send.off{opacity:.55;pointer-events:none}
+.hint{font-size:15px;color:var(--mu);margin:0}
+footer{margin-top:36px;padding:22px 0;border-top:1px solid var(--bd);color:var(--mu);font-size:15px;text-align:center}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+<div class="brand" id="brand"></div>
+<h1>الفيزياء مادة تُفهم، لا تُحفظ</h1>
+<p>شرح مبسّط وتدريب على أسئلة الامتحانات ومتابعة فردية للمرحلتين الأساسية والثانوية، حضورياً أو أونلاين.</p>
+<div class="btns"><a class="b p" href="#book">احجز حصة</a><a class="b s" href="#free">جرّب امتحاناً مجانياً</a></div>
+<svg class="arc" viewBox="0 0 520 130" role="img" aria-label="مسار قذيفة"><path d="M10 120 Q260 -70 510 120" fill="none" stroke="#f2b233" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"/><circle cx="260" cy="25" r="9" fill="#f2b233"/><line x1="0" y1="121" x2="520" y2="121" stroke="#4a5f82" stroke-width="1.5"/></svg>
+</div></header>
+
+<main class="w">
+<section id="programs"><h2>البرامج</h2><p class="lead">اختر المرحلة المناسبة، والحصة التجريبية الأولى بسعر مخفّض.</p>
+<div class="grid" id="grid"></div></section>
+
+<section><h2>كيف تبدأ؟</h2>
+<ol class="steps"><li>أرسل طلب الحجز بالنموذج أدناه، وسيصلني على واتساب.</li><li>أؤكد لك الموعد، ونبدأ بحصة تجريبية لتحديد مستواك.</li><li>نكمل بخطة أسبوعية مع واجبات وامتحانات إلكترونية وتقرير لوليّ الأمر.</li></ol></section>
+
+<section id="free"><h2>امتحانات إلكترونية مجانية</h2>
+<div class="free"><div><b>فيزياء الصف التاسع – الفصل الأول</b><br><span class="lead">قياس وقوى وحركة وشغل وآلات بسيطة، مع تصحيح فوري.</span></div><a class="b" id="exam" target="_blank" rel="noopener">ابدأ الامتحان</a></div>
+<div class="free" style="margin-top:12px"><div><b>فيزياء الصف العاشر – الفصل الأول</b><br><span class="lead">متجهات وحركة وقوة، مع حل كامل للمسائل.</span></div><a class="b" id="exam10" target="_blank" rel="noopener">ابدأ الامتحان</a></div></section>
+
+<section id="book"><h2>احجز حصتك</h2>
+<form onsubmit="return false">
+<div class="two"><label>الاسم<input id="n" autocomplete="name"></label>
+<label>المرحلة<select id="st"><option>الصف السابع</option><option>الصف الثامن</option><option>الصف التاسع</option><option>الصف العاشر</option><option>التوجيهي – الأول الثانوي</option><option>التوجيهي – الثاني الثانوي</option></select></label></div>
+<div class="two"><label>نوع الحصة<select id="md"><option>أونلاين</option><option>حضوري</option></select></label>
+<label>الوقت المناسب<input id="tm" placeholder="مثال: مساء الأحد"></label></div>
+<a class="b" id="send" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a>
+<p class="hint" id="hint">اكتب اسمك لتفعيل زر الإرسال.</p>
+</form></section>
+</main>
+<footer><div class="w" id="foot"></div></footer>
+
+<script>
+var CFG={name:"الأستاذ عماد",phone:"962779685498",examUrl:"exam-grade9.html",
+programs:[["الأساسي (7–9)","شرح المفاهيم الأساسية والحركة والقوة والطاقة مع تدريب مستمر.","السعر عند التواصل"],["التوجيهي العلمي","تغطية المنهاج كاملاً مع حل دورات سابقة ونماذج وزارة.","السعر عند التواصل"],["مراجعة نهائية مكثفة","حزمة حصص قبل الامتحانات: ملخصات وأسئلة متوقعة وحل نماذج.","السعر عند التواصل"]]};
+function $(i){return document.getElementById(i)}
+$("brand").textContent=CFG.name+" · الفيزياء";
+$("foot").textContent="للتواصل: واتساب "+CFG.phone+" — "+CFG.name;
+$("exam").href=CFG.examUrl;$("exam10").href="exam-grade10.html";
+CFG.programs.forEach(function(p){var d=document.createElement("div");d.className="c";var h=document.createElement("h3");h.textContent=p[0];var t=document.createElement("p");t.textContent=p[1];var r=document.createElement("span");r.className="pr";r.textContent=p[2];d.append(h,t,r);$("grid").appendChild(d)});
+function upd(){var n=$("n").value.trim(),a=$("send");
+if(!n){a.className="b off";a.removeAttribute("href");$("hint").textContent="اكتب اسمك لتفعيل زر الإرسال.";return}
+var m="السلام عليكم، أرغب بحجز حصة فيزياء.\nالاسم: "+n+"\nالمرحلة: "+$("st").value+"\nنوع الحصة: "+$("md").value+"\nالوقت المناسب: "+($("tm").value.trim()||"غير محدد");
+a.className="b";$("send").id="send";a.href="https://wa.me/"+CFG.phone+"?text="+encodeURIComponent(m);$("hint").textContent="سيفتح واتساب برسالة جاهزة، اضغط إرسال هناك.";}
+["n","st","md","tm"].forEach(function(i){$(i).addEventListener("input",upd);$(i).addEventListener("change",upd)});
+upd();
+</script>
+</body>
+</html>
